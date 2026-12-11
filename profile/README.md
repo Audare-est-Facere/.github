@@ -1,8 +1,19 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Audare-est-Facere/.github/main/profile/banner.png"
+       alt="Agentic coding extension and other digital solutions for SMEs." width="1280">
+</div>
+
 # Audare est Facere
 
 **Breakthroughs for SMEs.**
 
 Digital solutions that make your small business, and life, simpler.
+
+[![Website](https://img.shields.io/badge/website-audareestfacere.com-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://audareestfacere.com)
+[![Email](https://img.shields.io/badge/email-contact%40audareestfacere.com-10b981?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@audareestfacere.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Audare%20est%20Facere-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/audare-est-facere/)
+[![Bluesky](https://img.shields.io/badge/Bluesky-audareestfacere-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/audareestfacere.bsky.social)
+[![Instagram](https://img.shields.io/badge/Instagram-aef.strategy-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aef.strategy/)
 
 Far too many capable small businesses fail, not from bad ideas, but from work they had to do badly: marketing they never studied, funding they never had time to chase. AEF builds software that does that homework properly, so owners can run their business.
 
