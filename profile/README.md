@@ -4,14 +4,6 @@
 
 Digital solutions that make your small business, and life, simpler.
 
-```
-xavier@aef:~$ about
-Breakthroughs for SMEs.
-
-xavier@aef:~$ audare est facere
-to dare is to do ✓
-```
-
 Far too many capable small businesses fail, not from bad ideas, but from work they had to do badly: marketing they never studied, funding they never had time to chase. AEF builds software that does that homework properly, so owners can run their business.
 
 ---
@@ -39,11 +31,11 @@ The agentic coding assistant you own. Open source, local-first, bring your own m
 
 ## Who's behind this
 
-Xavier Arosemena, founder and engineer. 15+ years growing SMEs, working around their limitations, connecting them to their ideal client, and empowering their teams to scale.
+Xavier Arosemena, founder. 15+ years growing SMEs, working around their limitations, connecting them to their ideal client, and empowering their teams to scale.
 
-Audare est Facere is a one-person studio in Barendrecht, the Netherlands, building focused tools for small businesses since 2018.
+Audare est Facere is a studio in Barendrecht, the Netherlands, building focused tools for small businesses since 2018.
 
-`eenmanszaak · Barendrecht, NL · KvK 71558020 · BTW NL002501125B59 · founded 2018`
+`Barendrecht, NL · KvK 71558020 · BTW NL002501125B59 · founded 2018`
 
 ---
 
