@@ -13,12 +13,12 @@ Far too many capable small businesses fail, not from bad ideas, but from work th
 ### 01 // lead-genie-io
 Your next customers, mapped. A one-time go-to-market strategy built on research data, removing the guessing from growing your customer base.
 
-[Visit lead-genie](https://lead-genie.audareestfacere.com) · [Pricing on the website](https://audareestfacere.com/en/lead-genie/)
+[Visit lead-genie](https://audareestfacere.com/en/lead-genie/)
 
 ### 02 // duke-io
 Grants that match your expertise and mission, so you can focus on actually executing. Save money and time, but especially effort. Free trial, no credit card.
 
-[Start free](https://duke.audareestfacere.com) · [How it works](https://audareestfacere.com/en/duke/)
+[Start free](https://audareestfacere.com/en/duke/)
 
 ### 03 // roo-plus · open source
 The agentic coding assistant you own. Open source, local-first, bring your own model. A dev team of AI agents in your code editor, and plus.
